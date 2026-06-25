@@ -1,0 +1,2 @@
+MSK_BOOTSTRAP_SERVERS=b-3.uberkafkacluster.upi9vs.c2.kafka.eu-north-1.amazonaws.com:9092,b-2.uberkafkacluster.upi9vs.c2.kafka.eu-north-1.amazonaws.com:9092,b-1.uberkafkacluster.upi9vs.c2.kafka.eu-north-1.amazonaws.com:9092
+KAFKA_TOPIC=uber-ride-events
